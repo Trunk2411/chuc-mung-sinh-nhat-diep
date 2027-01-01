@@ -142,7 +142,7 @@ window.NOI_DUNG = {
       "Tuổi mới, mình mong công việc của bé thuận lợi, quyết định nào của bé cũng dẫn tới điều tốt đẹp. Hôm nào mệt thì nhớ là luôn có mình ở đây.",
       "Mong một năm thật thuận lợi cho hai đứa mình.",
     ],
-    ky: "Người thương của bé",
+    ky: "Trunki",
   },
   choGiau: "Mở ngăn kéo thứ hai của bàn làm việc.",   // chỗ giấu quà thật
 
